@@ -1,0 +1,1651 @@
+{
+  "release": "v2026.12.27",
+  "as_of": "2026-12-27",
+  "packages": [
+    {
+      "id": "cedict",
+      "pair": "zh-en",
+      "title": "CC-CEDICT",
+      "format": "TXT · UTF-8",
+      "coverage": "125,674 条",
+      "category": "open",
+      "version": "1.0 · 2026-12-26",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+      "credit": "CC-CEDICT contributors / MDBG. CEDICT © 1997, 1998 Paul Andrew Denisowski.",
+      "processing": "保留原始 ZIP。解压 cedict_ts.u8 可读繁体、简体、拼音和英文释义。",
+      "sources": [
+        {
+          "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.zip",
+          "sha256": "9285c7997df1a9cd8169ffb8d0a864f55e860ed5d18d72c64733765b11aea92b",
+          "bytes": 3994303
+        }
+      ],
+      "filename": "cedict.zip",
+      "bytes": 4001902,
+      "sha256": "139c907ec8be5806099f36e055b9c6dc90fd5b77b915b7b9dd095830c2c2a4f4",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/cedict.zip"
+    },
+    {
+      "id": "freedict",
+      "pair": "en-zh",
+      "title": "FreeDict / WikDict 英汉词典",
+      "format": "TEI XML · StarDict · DICT · SLOB",
+      "coverage": "19,345 条",
+      "category": "open",
+      "version": "2026.12.07",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://download.freedict.org/dictionaries/eng-zho/2026.12.07/",
+      "credit": "© 2002–2026 Wiktionary contributors, © 2014–2026 Karl Bartel (WikDict). Via DBnary and FreeDict.",
+      "processing": "四种格式来自同一版本，均保留上游原文件。作者见各词头在维基词典的页面历史，TEI 文件头有完整说明。",
+      "sources": [
+        {
+          "url": "https://download.freedict.org/dictionaries/eng-zho/2026.12.07/freedict-eng-zho-2026.12.07.src.tar.xz",
+          "sha256": "71a9c48631603eed67ab49b08a853de9af259575e5448eb03b3023b645e30d76",
+          "bytes": 860560
+        },
+        {
+          "url": "https://download.freedict.org/dictionaries/eng-zho/2026.12.07/freedict-eng-zho-2026.12.07.stardict.tar.xz",
+          "sha256": "6dbb0a10731a4ec1dfc6b33b5d9b53782ded295e03563536b87f36edcb22e7f7",
+          "bytes": 937760
+        },
+        {
+          "url": "https://download.freedict.org/dictionaries/eng-zho/2026.12.07/freedict-eng-zho-2026.12.07.dictd.tar.xz",
+          "sha256": "37e6c1f3467e3efddadc37688ee84e3f05d9ddcd52f06682a94b1aa6b3866cd4",
+          "bytes": 1091500
+        },
+        {
+          "url": "https://download.freedict.org/dictionaries/eng-zho/2026.12.07/freedict-eng-zho-2026.12.07.slob",
+          "sha256": "73489308d8c5a8f949864687ca90572710a3d67a2b5f98c7fa09f0e0fe5a1150",
+          "bytes": 1909126
+        }
+      ],
+      "filename": "freedict.zip",
+      "bytes": 4807359,
+      "sha256": "6d89c6afa2eb788f551ee67070b01915e20a8cb2d77527fc5c7a4bb352c85898",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/freedict.zip"
+    },
+    {
+      "id": "wiki-zh-en",
+      "pair": "zh-en",
+      "title": "维基词典 · 汉英释义",
+      "format": "JSONL",
+      "coverage": "195,079 条记录",
+      "category": "open",
+      "version": "enwiktionary 2026-10-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://kaikki.org/dictionary/rawdata.html",
+      "credit": "en.wiktionary.org contributors. Extraction via Kaikki.org / Wiktextract by Tatu Ylonen et al. Article credit and revision history via each record’s source URL.",
+      "processing": "按词头语言提取带释义的义项组，保留词头、词性、释义及可用标签。省略其他语种的翻译、音频、引文与例句。每条记录附来源链接，页面历史可查作者。提取和格式调整按 CC BY-SA 4.0 提供。记录按词条和词性等拆分，同一拼写可能多次出现。",
+      "sources": [
+        {
+          "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+          "sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+          "bytes": 3082476978
+        }
+      ],
+      "filename": "wiki-zh-en.zip",
+      "bytes": 8141469,
+      "sha256": "1f93e811c9e892db167be62425a837d7ec0166ffc701b91635cd3e1230402eb5",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wiki-zh-en.zip"
+    },
+    {
+      "id": "wiki-en-zh",
+      "pair": "en-zh",
+      "title": "维基词典 · 英汉释义",
+      "format": "JSONL",
+      "coverage": "95,146 条记录",
+      "category": "open",
+      "version": "zhwiktionary 2026-12-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://kaikki.org/zhwiktionary/rawdata.html",
+      "credit": "zh.wiktionary.org contributors. Extraction via Kaikki.org / Wiktextract by Tatu Ylonen et al. Article credit and revision history via each record’s source URL.",
+      "processing": "按词头语言提取带释义的义项组，保留词头、词性、释义及可用标签。省略其他语种的翻译、音频、引文与例句。每条记录附来源链接，页面历史可查作者。提取和格式调整按 CC BY-SA 4.0 提供。记录按词条和词性等拆分，同一拼写可能多次出现。",
+      "sources": [
+        {
+          "url": "https://kaikki.org/zhwiktionary/raw-wiktextract-data.jsonl.gz",
+          "sha256": "037edd53828056d99459b1a0c627acf7136607ca04bf48e1655fa2477e777b93",
+          "bytes": 230375114
+        }
+      ],
+      "filename": "wiki-en-zh.zip",
+      "bytes": 2534954,
+      "sha256": "5cdca9e6ed642f42027f37fa934cda6be2403b7945807c4f7443ab330d61f226",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wiki-en-zh.zip"
+    },
+    {
+      "id": "wiki-zh-en-translations",
+      "pair": "zh-en",
+      "title": "维基词典 · 汉英翻译表",
+      "format": "JSONL",
+      "coverage": "27,186 条记录",
+      "category": "open",
+      "version": "zhwiktionary 2026-12-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://kaikki.org/zhwiktionary/rawdata.html",
+      "credit": "zh.wiktionary.org contributors. Extraction via Kaikki.org / Wiktextract by Tatu Ylonen et al. Article credit and revision history via each record’s source URL.",
+      "processing": "筛选源语言词条中的目标语翻译，保留译词及可用的义项提示、罗马字和标签。每条记录附来源链接，页面历史可查作者。提取和格式调整按 CC BY-SA 4.0 提供。记录按词条和词性等拆分，同一拼写可能多次出现。",
+      "sources": [
+        {
+          "url": "https://kaikki.org/zhwiktionary/raw-wiktextract-data.jsonl.gz",
+          "sha256": "037edd53828056d99459b1a0c627acf7136607ca04bf48e1655fa2477e777b93",
+          "bytes": 230375114
+        }
+      ],
+      "filename": "wiki-zh-en-translations.zip",
+      "bytes": 802510,
+      "sha256": "f9522145d7b09c52e5709b62af4fe981cab457bd17004578f2b0ad06f89c5e25",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wiki-zh-en-translations.zip"
+    },
+    {
+      "id": "wiki-en-zh-translations",
+      "pair": "en-zh",
+      "title": "维基词典 · 英汉翻译表",
+      "format": "JSONL",
+      "coverage": "53,256 条记录",
+      "category": "open",
+      "version": "enwiktionary 2026-10-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://kaikki.org/dictionary/rawdata.html",
+      "credit": "en.wiktionary.org contributors. Extraction via Kaikki.org / Wiktextract by Tatu Ylonen et al. Article credit and revision history via each record’s source URL.",
+      "processing": "筛选源语言词条中的目标语翻译，保留译词及可用的义项提示、罗马字和标签。每条记录附来源链接，页面历史可查作者。提取和格式调整按 CC BY-SA 4.0 提供。记录按词条和词性等拆分，同一拼写可能多次出现。",
+      "sources": [
+        {
+          "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+          "sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+          "bytes": 3082476978
+        }
+      ],
+      "filename": "wiki-en-zh-translations.zip",
+      "bytes": 3474319,
+      "sha256": "f952630e92a186be8cf88005e86b3317c821dc20402565bc7b86b1dffe32dbf7",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wiki-en-zh-translations.zip"
+    },
+    {
+      "id": "naer",
+      "pair": "en-zh",
+      "title": "國家教育研究院学科术语表",
+      "format": "CSV",
+      "coverage": "139 份 CSV",
+      "category": "open",
+      "version": "2026-12-27",
+      "license": "OGDL 1.0",
+      "license_url": "https://data.gov.tw/license",
+      "homepage": "https://data.gov.tw/dataset/15398",
+      "credit": "國家教育研究院 · 见本包逐表显名声明 Attribution.txt 及 terms.json。",
+      "processing": "按输入文件哈希去重，保留全部 141 个来源，实际保存 139 份 CSV 原件。原表共 1,682,824 行，其中 1,682,814 行有中英文。各表可能重叠。按资料编号查阅 TERMS.md 和 terms.json。",
+      "sources": [
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E6%95%99%E8%82%B2%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "b674073b959c749546cac19ef867d27a908ee492d39f69cec4bc4c2dcdcaed57",
+          "bytes": 151200
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E4%BA%BA%E9%AB%94%E8%A7%A3%E5%89%96%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "6bef8a8d37ea80bc8e170aebae636cebbe1d21f3f6515a555a94f81ebbab5ea4",
+          "bytes": 430899
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8A%9B%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "67a144265e311d94b73b0b363f10725855d246aeb248a66890e311cc394a5c2c",
+          "bytes": 536250
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%9F%E6%9C%A8%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d7b4b305b33abffd94fb0a34f867a27af20f228b441bfff979caa28bed878412",
+          "bytes": 1898373
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%9F%E5%A3%A4%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "5cf652b7b7acb82fbf105dd53b7142641c6991e1c113b87d9e687ddcb50cfd3c",
+          "bytes": 171488
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%B7%A5%E7%A8%8B%E5%9C%96%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "4fd15c4eab3077b409f8b3d4529da3cc802504899c4f8d1e390622aa1ba7de2f",
+          "bytes": 298963
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%B7%A5%E6%A5%AD%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "99f17fbe61e1cd9c998c47285fcdb3a320eed93524dbdd6e8ba92a444c5f37db",
+          "bytes": 356354
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A7%E5%88%86%E6%B3%8C%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "f7d1fbfe41206557fd81693820d495e315b2ae5a3000637b0be0d374d71b054a",
+          "bytes": 172407
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "1082c629f1f830ef512a60887ec6829dcde0e539c455701c18941df64f56df77",
+          "bytes": 868783
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E4%B8%8D%E9%A3%BD%E5%92%8C%E9%9B%9C%E7%92%B0%E5%8C%96%E5%90%88%E7%89%A9%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "95f08af6f18fe7b3bdb8faa9c2b187e662fa45fac47f71b1923c9363ac6e8e3d",
+          "bytes": 3934
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%8C%96%E5%AD%B8%E5%85%83%E7%B4%A0.csv",
+          "sha256": "eb95827a1e129cfbbbed59aeed92d5fd4b9654a58b5fac553db86e9703142035",
+          "bytes": 7618
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%8C%96%E5%AD%B8%E7%9B%B8%E9%97%9C%E7%A7%91%E5%AD%B8%E5%AE%B6.csv",
+          "sha256": "2f49bbcdb0916993e1d2eabcea9f89d337a76e513fec22d59951eb4ff763eef8",
+          "bytes": 3992
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%8C%96%E5%AD%B8%E8%A1%93%E8%AA%9E%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "f5e769d062140c598a8b8c6e05610c2825aaba43447f6511cb6b8c1ae56d3465",
+          "bytes": 1752425
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E6%9C%89%E6%A9%9F%E5%8C%96%E5%90%88%E7%89%A9%E4%B9%8B%E5%9F%BA%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "06a29226bcdeca2b1a3186312a69af6e47a47f08cf1e03c1cf10ef6b08fe25cb",
+          "bytes": 69205
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E6%9C%89%E6%A9%9F%E5%8C%96%E5%90%88%E7%89%A9%E4%B9%8B%E5%9F%BA%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "06a29226bcdeca2b1a3186312a69af6e47a47f08cf1e03c1cf10ef6b08fe25cb",
+          "bytes": 69205
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "3eeef18d4071ec9688ca6db0891521ae6a12b915ac12b6bbb8de8b39d43ff4aa",
+          "bytes": 117560
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "4f4495a2ae748fe152557861f44edb3c80989d676abb2f70011f5d707d3fcba4",
+          "bytes": 834408
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%E4%BB%A5%E4%B8%8B%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "7e40bb0ca3a6fc59d09d1cd5ac6dc936acca00b3a236a4ca5f5db0f4e71be8a9",
+          "bytes": 97793
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%B8%B8%E8%A6%8B%E7%94%9F%E7%89%A9%E9%B9%BC%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "334b41865841fe6c0c3d62993a21ef30a51e7c3e0ec27dd916297f9be06bcb34",
+          "bytes": 21625
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%B8%B8%E8%A6%8B%E8%90%9C%E9%A1%9E%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "db439590ae4534d56bf3b01561335dcf1261eef8aa5c9a0e624f2394b2d3a929",
+          "bytes": 8205
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E7%84%A1%E6%A9%9F%E5%8C%96%E5%90%88%E7%89%A9.csv",
+          "sha256": "0f222ad5d4dd865a40c5700e72f9745ddac477994087bd8103ec02297d079a06",
+          "bytes": 555044
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8C%96%E5%AD%B8%E5%90%8D%E8%A9%9E-%E7%A1%BC%E5%8C%96%E5%90%88%E7%89%A9%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "376edc0bb15a21b5a7da147a3367f9a295cfa935b80d96d03478c30976d52c89",
+          "bytes": 19448
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%A4%A9%E6%96%87%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d25406ed93f8c8e9d07b7073904d882c87f5d833d62fd970e5c4faab7c6eebd7",
+          "bytes": 393817
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%BF%83%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d603fce3628389aa849c73f1af4104653357e715fb82946e35b67507d992f166",
+          "bytes": 803910
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%AF%94%E8%BC%83%E8%A7%A3%E5%89%96%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "2ec6c8c4b36a183e51a68139a9813d0b306c0e55d4d6306678e0acaa6e2aae70",
+          "bytes": 395470
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B0%B4%E5%88%A9%E5%B7%A5%E7%A8%8B%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "54d9f175e245579fd1653da9854a8c4f1da0229cf9e4d4c0c210ff483f138fd2",
+          "bytes": 286159
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%A4%96%E5%9C%8B%E5%9C%B0%E5%90%8D%E8%AD%AF%E5%90%8D.csv",
+          "sha256": "bd681cce187515e379ec591add4dbbdf0a097cfc1977c35550c0c68c3ca13081",
+          "bytes": 5793454
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%B8%82%E5%A0%B4%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "bdf255c3f42a2d19257ba3b78f7dc33ec22ab50b4385bcba378b3d41be3a0a0b",
+          "bytes": 115860
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d8d00e504e1e5feeeb5cad1464c1a1806963689dc43b398594d9e5bdce1556f0",
+          "bytes": 734133
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d7bc66c151667706d6c9c376d3a06ef01e8eb802c25fc2158c65449a560bf890",
+          "bytes": 223961
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%28%E5%90%AB%29%E4%BB%A5%E4%B8%8B%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "a32405596ffd273a44a4c2f70ea80d7806bd307ea86abb7cd05129c24bd2e89c",
+          "bytes": 196854
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E7%A7%91%E5%AD%B8%E5%AE%B6%E8%AD%AF%E5%90%8D.csv",
+          "sha256": "9031d2025e6212e3511034a48d6dc9cfaaccb8f3b48f47d1bd77f6c72ac569ea",
+          "bytes": 6688
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E7%89%A9%E5%AD%B8%E5%90%8D%E8%A9%9E-%E6%A4%8D%E7%89%A9%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "0a5bfe2c8f3ce93e2cea0d5fc0f3b070b9c9424bcf23c2c04f83a965bcfa53f4",
+          "bytes": 3587934
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E7%94%A2%E8%87%AA%E5%8B%95%E5%8C%96%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "c776dc68d91e65809376c2e9ac3b4f7180028c0945dc1329eef0f0caffbc92b9",
+          "bytes": 169036
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E6%85%8B%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "9ca23138eb3b916e654cc02618fad5ad80e5a34b14e051a404248917efc804e1",
+          "bytes": 450723
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%94%9F%E6%85%8B%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E7%94%9F%E6%85%8B%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "7a2392463cadc4ac667559df223d1a458d869d5f5ec4ae041ffb490ba4a90925",
+          "bytes": 392072
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "8bcc1067f173c956dbd9cb984e7a15df11d6c1f8d5c7142ece9ef1221d97818d",
+          "bytes": 566155
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "e59293c3773076891c63e4dbe8763b453e38348e9d54e4ca8d7dc074d4d1a04d",
+          "bytes": 54163
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%E5%90%AB%E4%BB%A5%E4%B8%8B%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "75b0eba6875ae0a5958813898718c245a7f3708ad7c4f3a6ee87cada9bce38ac",
+          "bytes": 42351
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "db6c3c22a2fe0547d35b4748b208d0889f8e8b2945a4b95738212c744192c51b",
+          "bytes": 305332
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%86%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "0a3423d91b7889c90864b43bee454d0d25d2622030203cc62b1598cfd1559622",
+          "bytes": 98248
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%86%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E5%9C%B0%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "45d2b412ec8d589d3626c7adbc6f98491ad5566a7bedce85309e74c8e617a02a",
+          "bytes": 279031
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E7%90%86%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%E5%90%AB%E4%BB%A5%E4%B8%8B%E5%9C%B0%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "5a80c8eb7690adf6c6d60f6aa0de1a734a7280eed7b9c74ce263cbfae9246279",
+          "bytes": 81513
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%B0%E8%B3%AA%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "46ec9b2b4540e4999a14a62a7e27fbadad4f9b65f4e8ae08b8076c26a0485dc2",
+          "bytes": 1388180
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%A1%8C%E6%94%BF%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "8faf844b2393fbb27f432a8a5df8e4194c6e64c8a0c7754b0a6242a7b2e4f05b",
+          "bytes": 255135
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "f531b9a38d8089ef830fe0b5d04ebf79503a5ac71062846e81f7d27e3897183a",
+          "bytes": 775743
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%87%91%E5%B1%AC%E6%9D%90%E6%96%99%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "c495e772a0a7d1bfe03175f54182c442c8db4ebc95c49f383ee5c1e74aaf2e2b",
+          "bytes": 541492
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E8%83%BD%E6%BA%90%E6%9D%90%E6%96%99%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "37161672359c5db04bbb5fe0d7b475554bcd48e55b9fa917e0e418e72c7b683e",
+          "bytes": 51601
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E5%88%86%E5%AD%90%E6%9D%90%E6%96%99%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "2dd09876f2d9abc56fb751e78d47a689a74886f7dd5fab6216bf68ee9ca91508",
+          "bytes": 214185
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%99%B6%E7%93%B7%E6%9D%90%E6%96%99%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d8a0eeb2ff20a35149f7f75af3bc411d02b0d7be0cc313dc712378b93997bfb5",
+          "bytes": 133459
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E5%A4%A7%E6%B0%A3%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "220f41f1b51a795f143279ffc2b5cd0ccce548911c52c716e158dc76bea8a32a",
+          "bytes": 42455
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E4%B8%AD%E9%86%AB%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "0602034b1f6b28d2966592a3c023eb70101254632c32b1cef663cf2cac889de0",
+          "bytes": 80836
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E5%8C%96%E5%AD%B8%E5%8C%96%E5%B7%A5%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "b57c3feecbcd9a37002f9c1dcf4baa7d1cfdd42bef180be967fd30545d36349a",
+          "bytes": 104553
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E5%9C%B0%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "951b7a5889cdeb9f7344db140c7f0aa44b119809d0241d639bcbadad65b29b8b",
+          "bytes": 11233
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E5%9C%B0%E8%B3%AA%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "08aeaa3fab3b8700013aa2d4bab1e0426c3c18f43c3dd892ded63bc90e57f1de",
+          "bytes": 47754
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E6%9E%97%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "b9b90a48068b429361b8d812ce8e79aef91d358b781ea6c91f444054dc08bf9c",
+          "bytes": 13271
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E7%89%A9%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "fabe4c6b2917f2ba8a587b3c1a1e8eae907a6ed8ef477eac047a5af5a9f172f9",
+          "bytes": 52330
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E8%A8%88%E7%AE%97%E6%A9%9F%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d8d65ba4097d45dd1c5d6b737fc942a1bd92d74d76ce6d6fb5348001b11b75bd",
+          "bytes": 115146
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E9%9F%B3%E6%A8%82%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "24c502a058bf8277b8ad6a3fe1c4cabb93852406e0134266193ab13a0210315b",
+          "bytes": 172012
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E6%B5%B7%E6%B4%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "8afa768b2d41fe4b2469093a50c9cb91e55e090443561c0d3d4cc1da37ae2632",
+          "bytes": 17054
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E7%95%9C%E7%89%A7%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d4818c99349531f08ec64248cb2769c41a4db626cf9b70ee51b8fca2f49353b1",
+          "bytes": 47723
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E7%B4%A1%E7%B9%94%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "ee9f1311082cdaac2462a8c0fb0c57b494a40fcea82f2ef1868be154f0226092",
+          "bytes": 29434
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E8%88%AA%E5%A4%A9%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "0cb3a52953aca8e2f39f2fd7a30fd11baa1d0cb703b1d11d8469b2bab00a11a3",
+          "bytes": 61016
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E8%88%AA%E7%A9%BA%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "5d00ac74b3c23377e92c06768763952852366e20d8d7886f9c18c27dacce74ac",
+          "bytes": 33422
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E5%8B%95%E7%89%A9%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "2cac81834d57071829409e229953d551039281ef47ac994dcf401f3a09b22e6c",
+          "bytes": 105604
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E9%80%9A%E4%BF%A1%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "907efca8655ebf730406ca2867f566575245ba9c00a315ed772eec3df9857bdd",
+          "bytes": 36977
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E6%A4%8D%E7%89%A9%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "bf5d2024c10bf7f9c678b58a09a8cbb355e496d18fbf6af1e91e681828036e9a",
+          "bytes": 78659
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E6%B8%AC%E7%B9%AA%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "cd90588b32633750ee98aa97b37fc4e171a62b952fe830fe29c7b273fb55ddfd",
+          "bytes": 6699
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E8%BE%B2%E6%A5%AD%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "10a866ef97182dd01f9c02ba5c9770ebe4e4b9c10e130217b02524cfa95bd92d",
+          "bytes": 73487
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E6%BC%81%E6%A5%AD%E6%B0%B4%E7%94%A2%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "60fd81d63621529b41585f7bdcffb51363e416bf310a9ecb75c47449e3b05089",
+          "bytes": 26820
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E8%BC%95%E5%B7%A5%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "44eca5f2c831ad66d335ab6959013aff91ec2ca7c5a957e0eb4420badd598bfb",
+          "bytes": 27606
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E6%95%B8%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "3618ae747f4e2fd071a9ca0ee825298d29eada1c347cdb8ffa5110ede3c99352",
+          "bytes": 505262
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E6%A9%9F%E6%A2%B0%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "64f803606c23684202a0191c9eaf68a4cbfd92a5c7e29cb0a4f34e7f4acde3ef",
+          "bytes": 253429
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E7%92%B0%E5%A2%83%E4%BF%9D%E8%AD%B7%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "198e135d16c2f4fb3298a8f8fdc3cccd66b3a150dfee30bd7472cfa6dc398f2a",
+          "bytes": 22285
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%85%A9%E5%B2%B8%E5%B0%8D%E7%85%A7%E5%90%8D%E8%A9%9E-%E9%86%AB%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "242feb13d93913ebecccccf43ab0340dd5f75ed4c6d8e4044e16db60f85d54e9",
+          "bytes": 67802
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9E%97%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "cb2d9cbbc82cbe873431a9a98d79df82434964597c979dfe3f0e656f8bbab43d",
+          "bytes": 320336
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%89%A9%E7%90%86%E5%8C%96%E5%AD%B8%E5%84%80%E5%99%A8%E8%A8%AD%E5%82%99%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "bb20326ba69485545361b6cac6da8045eb1d2cce76b42d7b2d009f9d384903d7",
+          "bytes": 943191
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%89%A9%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "deab126282e3ef5cd67274622049198af38f61cdb04a1e617aab850832c2b1c6",
+          "bytes": 1489169
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%89%A9%E7%90%86%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "267d083919ddb8a005e2eaef2de3dbdfb6007c43f9d56557574999cb9c6430d1",
+          "bytes": 52388
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%89%A9%E7%90%86%E5%AD%B8%E5%90%8D%E8%A9%9E-%E7%89%A9%E7%90%86%E7%9B%B8%E9%97%9C%E7%A7%91%E5%AD%B8%E5%AE%B6.csv",
+          "sha256": "53beaa43682e43b6942f0750c570d58d292206c04202cb04815343f5bfe5871d",
+          "bytes": 48988
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%89%A9%E7%90%86%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%E5%90%AB%E4%BB%A5%E4%B8%8B%E7%89%A9%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "f4b3b3f2667c5b5c52df18f2d714881efe0cac570e5447da6a18468783bd1de3",
+          "bytes": 46698
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%A4%BE%E6%9C%83%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "b46ea9eb41f2a48262b752027365d43cf5153fbfb3fa49c41a2e28744a4a5bd4",
+          "bytes": 246391
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%82%A5%E6%96%99%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "2731bf3f2628fdf0ff207b809e5625a9d3e2964f851b7c8a97b4566f019b2bd6",
+          "bytes": 74108
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%A7%91%E5%AD%B8%E6%95%99%E8%82%B2%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "4687558da7c16aedee4dfec8a784209ce8eb3e8616c08cb734a40b842ad4942f",
+          "bytes": 150531
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%A8%88%E9%87%8F%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "5a4841bb3313b80fe325a0970d6ae5a61267974a7a73f7ded6b26cf9267efff8",
+          "bytes": 1515937
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9F%B3%E6%A8%82%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "1b9413d7a69c8ac5bb403bfd9da6e9bd8836f3d1a792735289bafee3663c1380",
+          "bytes": 727753
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9F%B3%E6%A8%82%E5%90%8D%E8%A9%9E-%E9%9F%B3%E6%A8%82%E5%AE%B6.csv",
+          "sha256": "b5347eb3f8f6ae1e4dcfebfdde105e7ea9b9b68140d89b1e3edbe5d27ea0b077",
+          "bytes": 565116
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%A3%9F%E5%93%81%E7%A7%91%E6%8A%80%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "a46a827b308e1387a26ca04a1684335e5750741093141fb720dd9cb07dcc579b",
+          "bytes": 1804777
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%A0%B8%E8%83%BD%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "5b50f92c452e10aed849e55aec239fe1943a2a8e51075c1007177f5953a0d945",
+          "bytes": 1479833
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B0%A3%E8%B1%A1%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "64fdb76605f12af738edc1c5bad5ef006abebaaedaf55166df0de0310893e1e2",
+          "bytes": 1143511
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B5%B7%E4%BA%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "c5ba9449d5e6aa98e9bb047af6cd1a76ccbdd057ad3f97305f1831ec1d0ddeb7",
+          "bytes": 2535270
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B5%B7%E6%B4%8B%E5%9C%B0%E8%B3%AA%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "36b63677dfc0d963b15e2e405b32178fe00818881d4a6f943fbb19e817430de5",
+          "bytes": 2027698
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B5%B7%E6%B4%8B%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "aac122651a75af36af08fcda26babd1af7c61fb7d10fd63d831879de8512126a",
+          "bytes": 555690
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B5%B7%E6%B4%8B%E7%A7%91%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E6%B5%B7%E6%B4%8B%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "6010287198c5eee264475ea705c96de1e7216f53d75f6a2e55a8b03b1e4f9de4",
+          "bytes": 924062
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%95%9C%E7%89%A7%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "b969acfcb0fbde8dd4af173c52341c471d8f16e75b722980a7deb3819482049f",
+          "bytes": 867404
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%97%85%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "1af524ffe7fcd7fd53399e4d009fedb03953bc245aa026744986ed93b686ad7a",
+          "bytes": 590661
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%B4%A1%E7%B9%94%E7%A7%91%E6%8A%80%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "ad7f29faa1afcccd8a62031c84779f15a32663a0919fc724c89971e67a782acc",
+          "bytes": 1478104
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%88%AA%E7%A9%BA%E5%A4%AA%E7%A9%BA%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "543d8401da4b2a0cbd234f688492aef714aa167f32ddd7c1a48263cf29a7df6b",
+          "bytes": 1486778
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%8B%95%E7%89%A9%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "e837297bc7d5cecc72921e70d05bf3254f79b49bbc8c04bd9057594d8064d7ac",
+          "bytes": 1917349
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%99%E8%82%B2%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "6a72f8970c4e86999f53063866625df6852b93158b4a425b2a4bd0cab3b87d45",
+          "bytes": 188928
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%99%E8%82%B2%E5%AD%B8%E5%90%8D%E8%A9%9E-%E8%8B%B1%E5%9C%8B%E6%95%99%E8%82%B2%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "7a5b3fef788c76b2956f95de1bd668080e0ae81cecaf4d470308c1f7e57cfc8e",
+          "bytes": 34714
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%99%E8%82%B2%E5%AD%B8%E5%90%8D%E8%A9%9E-%E6%96%B0%E7%B7%A8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "46784efaf823b8aa5aa0813e46e4898965a4602f139d945ba95a09d20f66d4e6",
+          "bytes": 78620
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%B5%B1%E8%A8%88%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "5ea44726a32289b625df85d67efb1d15ee18f3abe50a228225e817d9ec871b9f",
+          "bytes": 954154
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%B4%B0%E8%8F%8C%E5%85%8D%E7%96%AB%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "55fc0e4d4a53a668cd565ff2dead18d0c00d57a662c9a43d0649f0f39fc9396f",
+          "bytes": 93522
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%80%9A%E8%A8%8A%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "62afa4db11fc9c522dd64276a406a6c902b561c05ed31b9321a1844734ebece8",
+          "bytes": 999436
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%80%A0%E8%88%B9%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "f7cbba13f878f052837279d1fb12020119b024c833945751540ddeed99f0bebd",
+          "bytes": 1834245
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%AD%9A%E9%A1%9E%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "1cfd8acd31e9dc3ceccb254559d2928d3265d8d32d0aa9d9ad591f30b247f1fc",
+          "bytes": 2772662
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%B8%AC%E9%87%8F%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "08432320d9f94677d7862c8cc2d79d6bb96d955e6f2bad92050369dd79b1cdf8",
+          "bytes": 919421
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%99%BC%E7%94%9F%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "363ac53b66c8fcaa0e558d0f8556723712d5956dae3847bd0668688fffd65e7e",
+          "bytes": 107609
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%96%B0%E8%81%9E%E5%82%B3%E6%92%AD%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "526b771cf0b1ef17b7e5a8a85bf7925fb7276b32765d8b7d2f79924c6eb24290",
+          "bytes": 1097895
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%9C%83%E8%A8%88%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "46eaea4143811919253f94cd86062dcd49a9376bbe8ee85ac8c514a5d00a9869",
+          "bytes": 337455
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "6c6f605a05ed30c9c11dadd1df5a4de3d7ca621a49b70f64669a847fc6d1eea9",
+          "bytes": 507758
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%B3%87%E8%A8%8A%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "25f0919ddbb645befb4146ba26bbe9ed663a0d4edbfd6a923876d88099ab02d3",
+          "bytes": 72766
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%B3%87%E8%A8%8A%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%E5%90%AB%E4%BB%A5%E4%B8%8B%E8%B3%87%E8%A8%8A%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "9931846343405436c5487a1c491a75c7522d93436d75722816cf2e23a6dc10fc",
+          "bytes": 61035
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%BE%B2%E6%A5%AD%E6%8E%A8%E5%BB%A3%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "22db85b4764983fe6aef7ab6603e45cf24535b26ca83ef7579bd026a6dbe6be5",
+          "bytes": 43609
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%BE%B2%E6%A5%AD%E6%A9%9F%E6%A2%B0%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "a3f8d0231d367c8f851448259f3a008d4a59de2fa8fde62aad20a049d36efef8",
+          "bytes": 187666
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9B%BB%E5%8A%9B%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "45c8e97fac7e68bef9e80e97d26da068f7c0fe7a017bd436f47d21b8ef199e2c",
+          "bytes": 4930535
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9B%BB%E5%8A%9B%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E9%9B%BB%E5%8A%9B%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "6de997c5926fc745ff78c770b249af35bfbeffebe040d1584f3637ccf4c2e9ff",
+          "bytes": 535067
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9B%BB%E5%AD%90%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "0a1845b1199ba0ce22f4e0ce365d6a1b8b7726e4040c5ab2209e8fb1984d2d65",
+          "bytes": 7876423
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9B%BB%E5%AD%90%E8%A8%88%E7%AE%97%E6%A9%9F%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "ed9a713cdbdbd67915796125a13c49875cf225b8f88c5a38ac7d58e2ca9a8360",
+          "bytes": 9656026
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9B%BB%E5%B7%A5%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E9%9B%BB%E5%B7%A5%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "63d3be7f4096676e05331bf9f09a62329ebd26f8f10fe582b37c4cfc5e711b39",
+          "bytes": 364145
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "a4ed1fb6bbe7f06a2959c69bfbc7eba3d9a5151c752da77da9b2c73553bc87a7",
+          "bytes": 13253510
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%AD%B8%E8%88%87%E8%B3%87%E8%A8%8A%E7%A7%91%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "0306e6b40dd61ee40fa3eb968702c491e9cde8203ab5efeb4d3bf609ab212838",
+          "bytes": 146217
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E5%AF%A6%E9%A9%97%E5%8B%95%E7%89%A9%E5%8F%8A%E6%AF%94%E8%BC%83%E9%86%AB%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "4d0ea879fcd240078ecfa70898f5d60f4fb9aa999b2703661b52f80c1632edb5",
+          "bytes": 552644
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%AE%A1%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "2f323ca6b4cf2a5a83dc01b1b044551c809e73f2f025858fd0b69c7b99e2bf4d",
+          "bytes": 1057195
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%B2%BE%E7%A5%9E%E7%97%85%E7%90%86%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "1474f29832515b28295c8d5bb7e27a13a39455782bcc6f8af2fc419180ab19a3",
+          "bytes": 83639
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%88%9E%E8%B9%88%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "6613859e68dc6dcede55ce86ea7a85c8e47d00af737852b1048cc3d81bf64142",
+          "bytes": 715610
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%B8%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "7d87046b66433e4e9331065473b7b1d3f03cddfab4540e3b2315239ad47e802c",
+          "bytes": 1146300
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E4%B8%AD%E5%B0%8F%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "eb064e1273ae37896b092bc6555aef1c9ee8d1ca5aa108ead27f6ecec3144dc4",
+          "bytes": 60821
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E6%95%B8%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "3618ae747f4e2fd071a9ca0ee825298d29eada1c347cdb8ffa5110ede3c99352",
+          "bytes": 505262
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%95%B8%E5%AD%B8%E5%90%8D%E8%A9%9E-%E9%AB%98%E4%B8%AD%E5%90%AB%E4%BB%A5%E4%B8%8B%E6%95%B8%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "667c45beb8c0590d8f1432609dc601d060146253a90ef4d01c4bf7e0f4340c67",
+          "bytes": 50113
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%A9%9F%E6%A2%B0%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "c5e04a7c9d1d9dd618e89f9184f98def7986814cdbfee5b5edee3a862b90fb00",
+          "bytes": 9638089
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%A9%9F%E6%A2%B0%E5%90%8D%E8%A9%9E-%E5%85%A9%E5%B2%B8%E6%A9%9F%E6%A2%B0%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d0662c047a04834d6b74dd23cc4f7ce77d3b68ababa723cfdd9422a27602d7cc",
+          "bytes": 275189
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E6%A9%9F%E6%A7%8B%E8%88%87%E6%A9%9F%E5%99%A8%E5%8E%9F%E7%90%86%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "1d50045862c2f50527a0b3afdd93fe24cbc0cb3e13784fe94d56b3ee0a4222ef",
+          "bytes": 126242
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%86%AB%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "513771c58cdf1be1e42539eb03a6bab8c250f9e1ac940119d7a19bc2fedcd3ac",
+          "bytes": 2104397
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%8D%B8%E9%86%AB%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "cc4599654cbf83fca9ec02b411f08cae8d4d8026925177477c26b97c30837863",
+          "bytes": 1568701
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E8%97%A5%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "d860186c9864624609f82751d398c1f0f1704eeaefb599e5ed633e7707cd9168",
+          "bytes": 334368
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%A4%A6%E5%86%B6%E5%B7%A5%E7%A8%8B%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "c286e31a64dc81767c7977e585fa2e29d7462627539d39e588d5825a221db05e",
+          "bytes": 845689
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E7%A4%A6%E7%89%A9%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "41f6f2270dcc588dce4f26a811c513eef08a40b1cc8f3293ed6afeab28d16a0b",
+          "bytes": 1759446
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%91%84%E9%80%A0%E5%AD%B8%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "f81727ed42f468b8a891eebb4d8d1a7445010ec0afa9fcfa0b4aabd4c17098ad",
+          "bytes": 330110
+        },
+        {
+          "url": "https://opendata.naer.edu.tw/%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E/%E5%9C%8B%E5%AE%B6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E9%99%A2-%E9%AB%94%E8%82%B2%E5%AD%B8%E8%A1%93%E5%90%8D%E8%A9%9E.csv",
+          "sha256": "25c53d01d8fc20ce9929f78889dd6484956c7f74e0c0bfef9a316aa537e0674b",
+          "bytes": 264863
+        }
+      ],
+      "filename": "naer.zip",
+      "bytes": 31035319,
+      "sha256": "893dc9d775af80f62454e435cca064ad03e3ef8fd8ead342c065d0124b9aaa2f",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/naer.zip"
+    },
+    {
+      "id": "cow",
+      "pair": "zh-en",
+      "title": "Chinese Open Wordnet 汉英对照",
+      "format": "JSONL · TAB",
+      "coverage": "79,797 个词义映射",
+      "category": "open",
+      "version": "OMW 406bf83 / PWN 3.0",
+      "license": "COW + WordNet 3.0",
+      "license_url": "https://github.com/omwn/omw-data/blob/main/wns/cow/LICENSE",
+      "homepage": "https://github.com/omwn/omw-data/tree/main/wns/cow",
+      "credit": "Chinese Open Wordnet © 2013, 2014 Francis Bond and Shan Wang. WordNet 3.0 © 2006 Princeton University.",
+      "processing": "保留 OMW 原始中文映射。另按 WordNet 3.0 同义词集编号连接英文词和释义，英文词下划线改为空格。词义相近时，未必可以逐词互译。英文原库另见 wordnet 包。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/omwn/omw-data/406bf83b3c507a3d1f26e88252d5d66893fd36bf/wns/cow/wn-data-cmn.tab",
+          "sha256": "379fd2e41d3e1395f9f27cf23a39c6181849ffb4020c14a07ed2a4d4dd651122",
+          "bytes": 2547318
+        },
+        {
+          "url": "https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz",
+          "sha256": "640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52",
+          "bytes": 11537239
+        }
+      ],
+      "filename": "cow.zip",
+      "bytes": 4789925,
+      "sha256": "a7113b4108f22978280bbb3cddf27cf389deb7c930f0b46e50b08c4dc1d11b65",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/cow.zip"
+    },
+    {
+      "id": "unihan",
+      "pair": "zh-en",
+      "title": "Unihan 汉字英释",
+      "format": "TSV",
+      "coverage": "23,285 条",
+      "category": "open",
+      "version": "17.0.0",
+      "license": "Unicode-3.0",
+      "license_url": "https://www.unicode.org/license.txt",
+      "homepage": "https://www.unicode.org/reports/tr38/",
+      "credit": "Unicode, Inc. © 1991–2026. Unicode Character Database 17.0.0.",
+      "processing": "仅从 Unihan_Readings.txt 提取 kDefinition，保留原英释并补上码位对应的字形。覆盖统一汉字，包含其他东亚语言用字。",
+      "sources": [
+        {
+          "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+          "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+          "bytes": 8518517
+        }
+      ],
+      "filename": "unihan.zip",
+      "bytes": 437279,
+      "sha256": "a63607fec36d8a08939f7aa9a3888bed56c2c87b7fd5cd329db5f7e62f04e457",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/unihan.zip"
+    },
+    {
+      "id": "hanzi",
+      "pair": "zh-en",
+      "title": "Make Me a Hanzi",
+      "format": "JSONL",
+      "coverage": "9,516 条有英释",
+      "category": "open",
+      "version": "bddc96d",
+      "license": "LGPL-3.0+",
+      "license_url": "https://www.gnu.org/licenses/lgpl-3.0.html",
+      "homepage": "https://github.com/skishore/makemeahanzi",
+      "credit": "Shaunak Kishore and contributors. Derived from Unihan and CJKlib.",
+      "processing": "原始 dictionary.txt 共 9,574 行，部分字只有拼音、偏旁或拆分。未收图形和字体。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/dictionary.txt",
+          "sha256": "744bb05d5b0742e9ee35c37791f94d56a173349b3367569e7ca11e510364d203",
+          "bytes": 2570140
+        }
+      ],
+      "filename": "hanzi.zip",
+      "bytes": 366205,
+      "sha256": "4c45197e0c841bcaea463d0c9fd6ef86c518d5ef1d161babce12ba4fb3d09bcf",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/hanzi.zip"
+    },
+    {
+      "id": "canto",
+      "pair": "zh-en",
+      "title": "CC-Canto 粤英词典",
+      "format": "TXT · UTF-8",
+      "coverage": "34,335 条",
+      "category": "open",
+      "version": "2017-02-02 / 2015-09-23",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "homepage": "https://www.cccanto.org/download.html",
+      "credit": "© 2015–17 Pleco Inc. Cantonese readings © 2015 Pleco Software Incorporated.",
+      "processing": "两个原包分别为粤英词典和 CC-CEDICT 的粤音补充表。粤音表未计入释义数，不与新版 CC-CEDICT 自动对齐。",
+      "sources": [
+        {
+          "url": "https://www.cccanto.org/cccanto-170202.zip",
+          "sha256": "0cc9e600a19c02405064d6d227d96563c09da1a0af1c7717508c0f231028af27",
+          "bytes": 1282537
+        },
+        {
+          "url": "https://www.cccanto.org/cccedict-canto-readings-150923.zip",
+          "sha256": "f6d99991791f49aaf96d97b2838a3ba9e057e060a5a9e24311cf851f8f71a950",
+          "bytes": 1874027
+        }
+      ],
+      "filename": "canto.zip",
+      "bytes": 3165606,
+      "sha256": "3664a5b1400455664be015694154b3e5daa945eaf7b022829b81f94ffd4cdae8",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/canto.zip"
+    },
+    {
+      "id": "wiki-zh-zh",
+      "pair": "zh-zh",
+      "title": "维基词典 · 汉汉释义",
+      "format": "JSONL",
+      "coverage": "82,192 条记录",
+      "category": "open",
+      "version": "zhwiktionary 2026-12-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://kaikki.org/zhwiktionary/rawdata.html",
+      "credit": "zh.wiktionary.org contributors. Extraction via Kaikki.org / Wiktextract by Tatu Ylonen et al. Article credit and revision history via each record’s source URL.",
+      "processing": "按词头语言提取带释义的义项组，保留词头、词性、释义及可用标签。省略其他语种的翻译、音频、引文与例句。每条记录附来源链接，页面历史可查作者。提取和格式调整按 CC BY-SA 4.0 提供。记录按词条和词性等拆分，同一拼写可能多次出现。",
+      "sources": [
+        {
+          "url": "https://kaikki.org/zhwiktionary/raw-wiktextract-data.jsonl.gz",
+          "sha256": "037edd53828056d99459b1a0c627acf7136607ca04bf48e1655fa2477e777b93",
+          "bytes": 230375114
+        }
+      ],
+      "filename": "wiki-zh-zh.zip",
+      "bytes": 3617468,
+      "sha256": "54473f1081938782d42f9cc5fd709d00c5c08a8e1101b93beb0b12836a3a2cb5",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wiki-zh-zh.zip"
+    },
+    {
+      "id": "hyzd",
+      "pair": "zh-zh",
+      "title": "开放汉语字典",
+      "format": "TSV",
+      "coverage": "6,427 条字音",
+      "category": "open",
+      "version": "0498775",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "homepage": "https://github.com/kfcd/hyzd",
+      "credit": "© 2009–2020 開放詞典 / Kaifang Cidian.",
+      "processing": "保留原始制表符分隔文件和说明。第 5 列有内容的记录为 2,375 条，其他记录可查读音或词例。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/kfcd/hyzd/04987755b16264636c01d28df4d96fa14dadd210/hyzd.txt",
+          "sha256": "df0eea95706daac4c57999ca60fa2cf3faba0b7654dc801eaa584afef1ae3348",
+          "bytes": 252463
+        }
+      ],
+      "filename": "hyzd.zip",
+      "bytes": 135880,
+      "sha256": "5f0e023fb3962ef7ce0a1791049a8542106811dc1c45a33fe9aa969dc697d221",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/hyzd.zip"
+    },
+    {
+      "id": "yyzd",
+      "pair": "zh-zh",
+      "title": "开放粤语字典",
+      "format": "TSV",
+      "coverage": "6,577 条字音",
+      "category": "open",
+      "version": "6cfb10f",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "homepage": "https://github.com/kfcd/yyzd",
+      "credit": "© 2009–2020 開放詞典 / Kaifang Cidian.",
+      "processing": "保留原始制表符分隔文件和说明。第 5 列有内容的记录为 740 条，其他记录可查读音或词例。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/kfcd/yyzd/6cfb10f9ab8061b0357cf7b27c4333a275dacc28/yyzd.txt",
+          "sha256": "e63f86e58b7dabc9f1d33ac5527d4e63ff43e79f9fef6486b92b0287043accd6",
+          "bytes": 165054
+        }
+      ],
+      "filename": "yyzd.zip",
+      "bytes": 81618,
+      "sha256": "63f81f38eefc2b864e88d625b3c397834f14b4ee6840619d37d73e8bdc54840c",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/yyzd.zip"
+    },
+    {
+      "id": "kangxi",
+      "pair": "zh-zh",
+      "title": "康熙字典 · WFG 版",
+      "format": "MDX + MDD",
+      "coverage": "1 组词库与资源",
+      "category": "open",
+      "version": "镜像 9364952",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "homepage": "https://fgwang.blogspot.com/2018/12/blog-post_10.html",
+      "credit": "WFG 整理，承自《開放康熙》。镜像由 lxs602 / Chinese-Mandarin-Dictionaries 提供。",
+      "processing": "完整保留 MDX 与 MDD，两文件请放在同一目录，用支持 MDict 的软件打开。未测试具体阅读器。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/lxs602/Chinese-Mandarin-Dictionaries/93649527294b8f7b363493c1a3fa907713dddd36/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8%20Kangxi%20Dictionary/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8.mdx",
+          "sha256": "562708a52c71ac4395a3155b292e8cd78dcc0d8532a7522632e289bc51dae036",
+          "bytes": 5677864
+        },
+        {
+          "url": "https://raw.githubusercontent.com/lxs602/Chinese-Mandarin-Dictionaries/93649527294b8f7b363493c1a3fa907713dddd36/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8%20Kangxi%20Dictionary/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8.mdd",
+          "sha256": "deb0dcefcfaa00d7a13b215a036f8a3bb96a5b7b58da7587786b0358d69541b7",
+          "bytes": 51809191
+        },
+        {
+          "url": "https://raw.githubusercontent.com/lxs602/Chinese-Mandarin-Dictionaries/93649527294b8f7b363493c1a3fa907713dddd36/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8%20Kangxi%20Dictionary/Licence%20%E8%A8%B1%E5%8F%AF%E8%AD%89.txt",
+          "sha256": "c2f9356c1db2ceea687c9a112ebfa7ab68f3f2f744bbd06b90091d9975f6b40a",
+          "bytes": 19384
+        }
+      ],
+      "filename": "kangxi.zip",
+      "bytes": 57502702,
+      "sha256": "17fcafcc601abde9563d9956723b64248d9a2f1e3432bdad4ad5beb6b3e2e43c",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/kangxi.zip"
+    },
+    {
+      "id": "shuowen",
+      "pair": "zh-zh",
+      "title": "說文解字注",
+      "format": "XML",
+      "coverage": "11,246 个字头标签",
+      "category": "open",
+      "version": "b8bf691",
+      "license": "GPL-2.0",
+      "license_url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "homepage": "https://github.com/cjkvi/cjkvi-dict",
+      "credit": "CJKVI Dictionary Database contributors. 原始资料归属及研究项目信息见源文件。",
+      "processing": "原始数据。XML 配套样式表另附，读取文本不需要执行样式表。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/cjkvi/cjkvi-dict/b8bf691420ebeb49e1f43f3f46a6f42828bdbeee/swjz.xml",
+          "sha256": "1a2eb158592d2a452efe38ec289b4ef0094607a054eed6c4a4eb62944cd4f847",
+          "bytes": 6338428
+        }
+      ],
+      "filename": "shuowen.zip",
+      "bytes": 1886123,
+      "sha256": "19ec9ce8a14270c48cbdc3de5c5054a1d0300f7fe23a8def68ebc8249578eac6",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/shuowen.zip"
+    },
+    {
+      "id": "guangyun",
+      "pair": "zh-zh",
+      "title": "校正宋本廣韻",
+      "format": "XML",
+      "coverage": "25,551 个字头标签",
+      "category": "open",
+      "version": "b8bf691",
+      "license": "GPL-2.0",
+      "license_url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "homepage": "https://github.com/cjkvi/cjkvi-dict",
+      "credit": "CJKVI Dictionary Database contributors. 原始资料归属及研究项目信息见源文件。",
+      "processing": "原始数据。XML 配套样式表另附，读取文本不需要执行样式表。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/cjkvi/cjkvi-dict/b8bf691420ebeb49e1f43f3f46a6f42828bdbeee/sbgy.xml",
+          "sha256": "4bbe2b0faa9c36c2dfcfde00b595f09b88109178ca4318fe36588498046be23c",
+          "bytes": 2729020
+        }
+      ],
+      "filename": "guangyun.zip",
+      "bytes": 612852,
+      "sha256": "2aff7b03516ff902b0dafa500a0269f623a60e02773930e29bb29179bafab6bb",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/guangyun.zip"
+    },
+    {
+      "id": "xuesheng",
+      "pair": "zh-zh",
+      "title": "學生字典",
+      "format": "TXT",
+      "coverage": "8,683 行字头及附字",
+      "category": "open",
+      "version": "b8bf691",
+      "license": "GPL-2.0",
+      "license_url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "homepage": "https://github.com/cjkvi/cjkvi-dict",
+      "credit": "CJKVI Dictionary Database contributors. 原始资料归属及研究项目信息见源文件。",
+      "processing": "原始数据。标有两个或更多星号的行计入字头及附字。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/cjkvi/cjkvi-dict/b8bf691420ebeb49e1f43f3f46a6f42828bdbeee/xszd.txt",
+          "sha256": "c3eaa8798ba4de74d9edb48ec0323dcaa8afbf2c1bed9d8fdfd2b97013fbd11c",
+          "bytes": 1214354
+        }
+      ],
+      "filename": "xuesheng.zip",
+      "bytes": 533722,
+      "sha256": "4fd1290c46bf1642bd6011241e55a20bb1aacb7a48a28be076fa36d752738a71",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/xuesheng.zip"
+    },
+    {
+      "id": "wiki-en-en",
+      "pair": "en-en",
+      "title": "维基词典 · 英英释义",
+      "format": "JSONL",
+      "coverage": "1,497,828 条记录",
+      "category": "open",
+      "version": "enwiktionary 2026-10-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://kaikki.org/dictionary/rawdata.html",
+      "credit": "en.wiktionary.org contributors. Extraction via Kaikki.org / Wiktextract by Tatu Ylonen et al. Article credit and revision history via each record’s source URL.",
+      "processing": "按词头语言提取带释义的义项组，保留词头、词性、释义及可用标签。省略其他语种的翻译、音频、引文与例句。每条记录附来源链接，页面历史可查作者。提取和格式调整按 CC BY-SA 4.0 提供。记录按词条和词性等拆分，同一拼写可能多次出现。",
+      "sources": [
+        {
+          "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+          "sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+          "bytes": 3082476978
+        }
+      ],
+      "filename": "wiki-en-en.zip",
+      "bytes": 50976461,
+      "sha256": "2b8a1d9170da248e0e0186e2b3e9ba9a0f8f07fcb75e551f726c82d30b9e363c",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wiki-en-en.zip"
+    },
+    {
+      "id": "oewn",
+      "pair": "en-en",
+      "title": "Open English Wordnet 2026+",
+      "format": "XML · JSON · WNDB",
+      "coverage": "120,579 个同义词集",
+      "category": "open",
+      "version": "2026+",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "homepage": "https://en-word.net/downloads",
+      "credit": "© Open English Wordnet Team. Based on Princeton WordNet. Underlying WordNet terms retained in WNDB_License.txt.",
+      "processing": "含专有名词的 Plus 版。三个文件为同一版不同格式，保留原包。原始 WordNet 部分须一并保留原许可。",
+      "sources": [
+        {
+          "url": "https://en-word.net/downloads/english-wordnet-2026-plus.xml.gz",
+          "sha256": "4a99c0f69d8eba54c1515fca45efcc6ef23feb8aaea832215edb1964b0d3ac72",
+          "bytes": 12866748
+        },
+        {
+          "url": "https://en-word.net/downloads/english-wordnet-2026-plus-json.zip",
+          "sha256": "28c4e69e6efa1754a4cf38e48520548cdd70a67371dbe82d83f9df0a9b5feae5",
+          "bytes": 10646204
+        },
+        {
+          "url": "https://en-word.net/downloads/english-wordnet-2026-plus.zip",
+          "sha256": "cbd51221c92133571b56aaf80d3ff258a691512e8f3b5eaec64ea593fb61af7c",
+          "bytes": 10982276
+        }
+      ],
+      "filename": "oewn.zip",
+      "bytes": 34510391,
+      "sha256": "161f9db5c0b8a46c2e7d9f56af0ea3aec38e1422fe3c38916371db6d5a5673e5",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/oewn.zip"
+    },
+    {
+      "id": "wordnet",
+      "pair": "en-en",
+      "title": "WordNet 3.0",
+      "format": "WNDB · tar.gz",
+      "coverage": "117,659 个同义词集",
+      "category": "open",
+      "version": "3.0",
+      "license": "WordNet 3.0",
+      "license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+      "homepage": "https://wordnet.princeton.edu/",
+      "credit": "WordNet 3.0 © 2006 Princeton University. All rights reserved.",
+      "processing": "保留原始源码包。数据位于 WordNet-3.0/dict/，无需安装软件即可读取 data.*。",
+      "sources": [
+        {
+          "url": "https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz",
+          "sha256": "640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52",
+          "bytes": 11537239
+        }
+      ],
+      "filename": "wordnet.zip",
+      "bytes": 11539322,
+      "sha256": "bbf397be985ad12979b91faf320ff2afefe7150fb6001a2d3b964404a18d04cb",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wordnet.zip"
+    },
+    {
+      "id": "wordset",
+      "pair": "en-en",
+      "title": "Wordset Dictionary",
+      "format": "JSON",
+      "coverage": "108,128 条有释义",
+      "category": "open",
+      "version": "4503bfa",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://github.com/wordset/wordset-dictionary",
+      "credit": "Wordset, Inc. and contributors. Includes WordNet 3.0 © 2006 Princeton University.",
+      "processing": "保留上游快照 ZIP。data/ 下 27 份 JSON 共有 108,133 个键，其中 5 个没有 meanings 内容。请保留内附的 WordNet 条款。",
+      "sources": [
+        {
+          "url": "https://codeload.github.com/wordset/wordset-dictionary/zip/4503bfafbe4556361a296b9d368c18168dfb56c3",
+          "sha256": "59f47028b505832aae5c8d1c8ae9663a3c037888bf470104e97dafa7064db129",
+          "bytes": 17420328
+        }
+      ],
+      "filename": "wordset.zip",
+      "bytes": 17427977,
+      "sha256": "ef8789953c2aaa9989886c753876d841001059c9b013acfbab6e011d4909b547",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/wordset.zip"
+    },
+    {
+      "id": "gcide",
+      "pair": "en-en",
+      "title": "GNU GCIDE",
+      "format": "CIDE · tar.xz",
+      "coverage": "131,563 个 ent 标签",
+      "category": "open",
+      "version": "0.54",
+      "license": "GPL-3.0+",
+      "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "homepage": "https://gcide.gnu.org.ua/about",
+      "credit": "© 1992–2021 Patrick J. Cassidy, © 2012–2024 Sergey Poznyakoff and contributors.",
+      "processing": "原始可编辑源码包，基于 1913 年 Webster 词典，含 WordNet 补充。",
+      "sources": [
+        {
+          "url": "https://ftp.gnu.org/gnu/gcide/gcide-0.54.tar.xz",
+          "sha256": "22416f6f36175b160dc388b7547512514d464473cf7d7c898d738efb26c51d42",
+          "bytes": 14803080
+        }
+      ],
+      "filename": "gcide.zip",
+      "bytes": 14816513,
+      "sha256": "917a7987c8cded68dacd5f859aeadb6c4d01af2e2f1387a840bd4539685d398b",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/gcide.zip"
+    },
+    {
+      "id": "foldoc",
+      "pair": "en-en",
+      "title": "FOLDOC 计算机词典",
+      "format": "TXT",
+      "coverage": "15,282 行词头及标题",
+      "category": "open",
+      "version": "2026-12-27",
+      "license": "GFDL-1.1+",
+      "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.1.html",
+      "homepage": "https://foldoc.org/",
+      "credit": "The Free On-line Dictionary of Computing, http://foldoc.org/, Editor Denis Howe. Copyright 1985 by Denis Howe.",
+      "processing": "原始 Dictionary 文件。许可全文在 GNU Free Documentation License 条目中。未设置不变章节或封面文字。",
+      "sources": [
+        {
+          "url": "https://foldoc.org/Dictionary",
+          "sha256": "4e3f05d40ba976d804a69e8513a1e7b446500dded181662881bb0a152dac32b7",
+          "bytes": 5451795
+        }
+      ],
+      "filename": "foldoc.zip",
+      "bytes": 2176688,
+      "sha256": "f47e51f977247a941b23b5ec4f2ca65c502a82e4daf51e76c8bd652aecca956d",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/foldoc.zip"
+    },
+    {
+      "id": "moe-revised",
+      "pair": "zh-zh",
+      "title": "重編國語辭典修訂本",
+      "format": "XLSX 原包",
+      "coverage": "163,909 数据行",
+      "category": "verbatim",
+      "version": "2015_20260929",
+      "license": "CC BY-ND 3.0 TW",
+      "license_url": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "homepage": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html",
+      "credit": "中華民國教育部（Ministry of Education, R.O.C.）。《重編國語辭典修訂本》（版本編號：2015_20260929）網址：http://dict.revised.moe.edu.tw/",
+      "processing": "收录官方文字资料 ZIP 原件，未改动。附完整公眾授權使用說明。不得修改条目内容或转成简化字，请保留说明和版本信息。",
+      "sources": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_revised_2015_20260929.zip",
+          "sha256": "65a24fff76d0fbfa078541f39761bb9f302bdf7ad6bb48be4ce1052d1b49f609",
+          "bytes": 30615676
+        },
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/reviseddict_10312.odt",
+          "sha256": "ea1086d297ac5a7a795246f088cc49fd950f816ea508ed903fee936c4f8718ef",
+          "bytes": 46611
+        }
+      ],
+      "filename": "moe-revised.zip",
+      "bytes": 30664102,
+      "sha256": "2d9e8d79ff8507ff96d0e1ce0c53bb867ffcd678ce6b34995b12340b0ec7c24f",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/moe-revised.zip"
+    },
+    {
+      "id": "moe-concised",
+      "pair": "zh-zh",
+      "title": "國語辭典簡編本",
+      "format": "XLSX 原包",
+      "coverage": "45,178 数据行",
+      "category": "verbatim",
+      "version": "2014_20260929",
+      "license": "CC BY-ND 3.0 TW",
+      "license_url": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "homepage": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html",
+      "credit": "中華民國教育部（Ministry of Education, R.O.C.）。《國語辭典簡編本》（版本編號：2014_20260929）網址：http://dict.concised.moe.edu.tw/",
+      "processing": "收录官方文字资料 ZIP 原件，未改动。附完整公眾授權使用說明。不得修改条目内容或转成简化字，请保留说明和版本信息。",
+      "sources": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_concised_2014_20260929.zip",
+          "sha256": "5bab99dac44ad7a6ccdcf481e770e8aca05ede7445c4cc25b8199e0e5df64cf2",
+          "bytes": 6940153
+        },
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/conciseddict_10312.odt",
+          "sha256": "2c9e77ebdd0f4b6d5482d9fff9816a8c432a94af985df44c706ab2c0ec0a9240",
+          "bytes": 47633
+        }
+      ],
+      "filename": "moe-concised.zip",
+      "bytes": 6989596,
+      "sha256": "15884c77e32744134ac9e24eca4086e6c19f6e6e89ceb71dc14d799982a6d21c",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/moe-concised.zip"
+    },
+    {
+      "id": "moe-mini",
+      "pair": "zh-zh",
+      "title": "國語小字典",
+      "format": "XLSX 原包",
+      "coverage": "4,719 数据行",
+      "category": "verbatim",
+      "version": "2019_20260929",
+      "license": "CC BY-ND 3.0 TW",
+      "license_url": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "homepage": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html",
+      "credit": "中華民國教育部（Ministry of Education, R.O.C.）。《國語小字典》（版本編號：2019_20260929）網址：http://dict.mini.moe.edu.tw/",
+      "processing": "收录官方文字资料 ZIP 原件，未改动。附完整公眾授權使用說明。不得修改条目内容或转成简化字，请保留说明和版本信息。",
+      "sources": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_mini_2019_20260929.zip",
+          "sha256": "f83404ae6ab76c094890352eaee6703c9dad566ab529cdc6f16a72841df35232",
+          "bytes": 1159245
+        },
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/minidict_10312.odt",
+          "sha256": "076e45bdd1632286ecfb66fddbedcb1bdeef41502f3cdb1f420917f558bd91f9",
+          "bytes": 46063
+        }
+      ],
+      "filename": "moe-mini.zip",
+      "bytes": 1207078,
+      "sha256": "4914e6ea8c9411eee8aacdebfbc21bb245b2b228c40eeab4df5fe7b8edfc1e38",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/moe-mini.zip"
+    },
+    {
+      "id": "moe-idioms",
+      "pair": "zh-zh",
+      "title": "成語典",
+      "format": "XLSX 原包",
+      "coverage": "5,489 数据行",
+      "category": "verbatim",
+      "version": "2020_20260929",
+      "license": "CC BY-ND 3.0 TW",
+      "license_url": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "homepage": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html",
+      "credit": "中華民國教育部（Ministry of Education, R.O.C.）。《成語典》（版本編號：2020_20260929）網址：http://dict.idioms.moe.edu.tw/",
+      "processing": "收录官方文字资料 ZIP 原件，未改动。附完整公眾授權使用說明。不得修改条目内容或转成简化字，请保留说明和版本信息。",
+      "sources": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_idioms_2020_20260929.zip",
+          "sha256": "33dc230ceb126cccfe3dc6e17e3b38b99618b8d6c6ff85ee911493065dc2850e",
+          "bytes": 5337208
+        },
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/idiomsdict_10409.odt",
+          "sha256": "9147c0abd70dbbb83d2cae1eab74ec56a7137e48b067c3df67eea293dae411c9",
+          "bytes": 46289
+        }
+      ],
+      "filename": "moe-idioms.zip",
+      "bytes": 5385271,
+      "sha256": "9e89842bb2ed39f5a054daf4b7864d7490ae37cf876b09767435ec3061f3cea1",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/moe-idioms.zip"
+    },
+    {
+      "id": "webster",
+      "pair": "en-en",
+      "title": "Webster’s Unabridged Dictionary",
+      "format": "TXT",
+      "coverage": "1 部全文",
+      "category": "historical",
+      "version": "eBook #29765",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/29765",
+      "credit": "Various · Graham Lawrence · Project Gutenberg eBook #29765.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+          "sha256": "86fb9c28c32008ea288ca4bcf34f4f0d3d11ccf9e0898294d98b73671497f1d3",
+          "bytes": 28956350
+        }
+      ],
+      "filename": "webster.zip",
+      "bytes": 10659406,
+      "sha256": "e94d138a2ecd8826acfcca1f9d33ca4f7d32f51322ce9a3581fd5fcb06dce101",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/webster.zip"
+    },
+    {
+      "id": "roget",
+      "pair": "en-en",
+      "title": "Roget 英语分类同义词典",
+      "format": "TXT",
+      "coverage": "1 部全文",
+      "category": "historical",
+      "version": "eBook #10681",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/10681",
+      "credit": "Peter Mark Roget · Project Gutenberg eBook #10681.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/10681/pg10681.txt",
+          "sha256": "20de698e5db9d5c8e9dc9a50e0c8be53483b14f4cb3d0c879bf85c6d17d32a12",
+          "bytes": 1519290
+        }
+      ],
+      "filename": "roget.zip",
+      "bytes": 596078,
+      "sha256": "9441c803345d5484d65549f4572b8317807399b4a5bcaff09fa7f6efe806e419",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/roget.zip"
+    },
+    {
+      "id": "soule",
+      "pair": "en-en",
+      "title": "Soule 英语近义表达词典",
+      "format": "TXT",
+      "coverage": "1 部全文",
+      "category": "historical",
+      "version": "eBook #38390",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/38390",
+      "credit": "Richard Soule · Project Gutenberg eBook #38390.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/38390/pg38390.txt",
+          "sha256": "6d45dde819d9a36ab18daeee053f04decbdb954158f6fce962632463eaae92cf",
+          "bytes": 2234946
+        }
+      ],
+      "filename": "soule.zip",
+      "bytes": 795706,
+      "sha256": "7d23bc1a5a88e9d27cf572317c4d10e09494c3a50385ebe2e3aa6a892d5208d9",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/soule.zip"
+    },
+    {
+      "id": "moby",
+      "pair": "en-en",
+      "title": "Moby Thesaurus II",
+      "format": "TXT",
+      "coverage": "30,260 行同义词组",
+      "category": "historical",
+      "version": "eBook #3202",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/3202",
+      "credit": "Grady Ward · Project Gutenberg eBook #3202.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。 附 Grady Ward 声明为公版的主同义词表，来自 XMission 镜像。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/3202/pg3202.txt",
+          "sha256": "cefca5b936f8d6ff7ddb283dce7443711c90e8211c435082e61048f6488de29e",
+          "bytes": 24805
+        },
+        {
+          "url": "https://mirrors.xmission.com/gutenberg/3/2/0/3202/files/mthesaur.txt",
+          "sha256": "7c9742b1ed94435a893c0719b426725edb8a5242f8c526a75461bd6cee2dfd32",
+          "bytes": 24853275
+        }
+      ],
+      "filename": "moby.zip",
+      "bytes": 9292271,
+      "sha256": "5c498a2fb6584559bfd6a060aee148d0c363da2f80d22573f2adb7a8440315fb",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/moby.zip"
+    },
+    {
+      "id": "jargon",
+      "pair": "en-en",
+      "title": "The Jargon File 4.2.2",
+      "format": "TXT",
+      "coverage": "1 部全文",
+      "category": "historical",
+      "version": "eBook #3008",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/3008",
+      "credit": "Eric S. Raymond and Guy L. Steele · Project Gutenberg eBook #3008.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/3008/pg3008.txt",
+          "sha256": "bd62c763d10add0e27547a43706379444ecfcbc5fce7aaa097a1798a2f5ba21a",
+          "bytes": 1614525
+        }
+      ],
+      "filename": "jargon.zip",
+      "bytes": 640887,
+      "sha256": "eeb2bf16c62f1d4d31b2cdfd2348b708c3d1fd26817578817c41b31181828da8",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/jargon.zip"
+    },
+    {
+      "id": "grose",
+      "pair": "en-en",
+      "title": "1811 英语俚语词典",
+      "format": "TXT",
+      "coverage": "1 部全文",
+      "category": "historical",
+      "version": "eBook #5402",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/5402",
+      "credit": "Francis Grose · Project Gutenberg eBook #5402.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/5402/pg5402.txt",
+          "sha256": "45627458ee4604afb468292dfd1fc979321f3fc9b922a4b1e68fbed6bd8ca144",
+          "bytes": 511950
+        }
+      ],
+      "filename": "grose.zip",
+      "bytes": 212666,
+      "sha256": "38cfed8a12983ebf9dc1c1ea06b9c03e3c043df5da5cc73c0bda184490dbd548",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/grose.zip"
+    },
+    {
+      "id": "devil",
+      "pair": "en-en",
+      "title": "魔鬼辞典 · 讽刺文学",
+      "format": "TXT",
+      "coverage": "1 部全文",
+      "category": "historical",
+      "version": "eBook #972",
+      "license": "美国公版 · PG 条款",
+      "license_url": "https://www.gutenberg.org/policy/license.html",
+      "homepage": "https://www.gutenberg.org/ebooks/972",
+      "credit": "Ambrose Bierce · Project Gutenberg eBook #972.",
+      "processing": "免费原样转载，完整声明与条款见文本。美国以外请按所在地核对作品状态。",
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/972/pg972.txt",
+          "sha256": "7647d34ce676ad30d3e7d9545d535c5f6d936e1f7d71492747d1fa81a5102976",
+          "bytes": 394033
+        }
+      ],
+      "filename": "devil.zip",
+      "bytes": 166003,
+      "sha256": "ec44e805be473b5130eb35f48e44380ccaf5cb453f475ceb41104dba619ff4ef",
+      "url": "https://github.com/MingHubX/open-dictionaries-zh-en/releases/download/v2026.12.27/devil.zip"
+    }
+  ]
+}
